@@ -1,0 +1,9 @@
+# Configurações locais (não versionar chaves/URLs pessoais)
+config.properties
+
+# Arquivos compilados Java / BlueJ
+*.class
+*.ctxt
+*.jar
+bluej.pkg
+.DS_Store
